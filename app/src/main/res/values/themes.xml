@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.DizdarDns" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#060B18</item>
+        <item name="android:statusBarColor">#060B18</item>
+        <item name="android:navigationBarColor">#060B18</item>
+    </style>
+</resources>

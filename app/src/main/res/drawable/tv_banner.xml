@@ -1,0 +1,69 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <!-- Full-Bleed Obsidian-Cyan Gradient -->
+    <path android:pathData="M0,0h320v180h-320z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="320"
+                android:endY="180"
+                android:type="linear">
+                <item android:color="#0B2747" android:offset="0.0" />
+                <item android:color="#07162E" android:offset="0.55" />
+                <item android:color="#040A17" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Soft Cyan Glow -->
+    <path
+        android:fillColor="#2400E5FF"
+        android:pathData="M160,8a82,82 0 1,0 0,164a82,82 0 1,0 0,-164z" />
+
+    <!-- Subtle Signal Arcs -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00E5FF"
+        android:strokeAlpha="0.20"
+        android:strokeWidth="2.5"
+        android:pathData="M-10,148 Q160,104 330,148" />
+
+    <!-- Large Centered Encrypted DNS Shield -->
+    <path android:pathData="M160,24 L214,45 L214,88 C214,122 190,146 160,158 C130,146 106,122 106,88 L106,45 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="106"
+                android:startY="24"
+                android:endX="214"
+                android:endY="158"
+                android:type="linear">
+                <item android:color="#00E5FF" android:offset="0.0" />
+                <item android:color="#2563EB" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Lock Shackle -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="7.5"
+        android:strokeLineCap="round"
+        android:pathData="M144,86 v-12 a16,16 0 0,1 32,0 v12" />
+
+    <!-- Lock Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M138,85 h44 a7,7 0 0,1 7,7 v26 a7,7 0 0,1 -7,7 h-44 a7,7 0 0,1 -7,-7 v-26 a7,7 0 0,1 7,-7 z" />
+
+    <!-- Keyhole -->
+    <path
+        android:fillColor="#0B2747"
+        android:pathData="M160,97 a5.5,5.5 0 1,0 0,11 a5.5,5.5 0 1,0 0,-11 z M157.5,105 h5 v11 h-5 z" />
+</vector>
